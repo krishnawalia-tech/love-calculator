@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Love Calculator ❤️</title>
+<style>
+body{
+    font-family:Arial;
+    text-align:center;
+    background:linear-gradient(135deg,#ff4d6d,#ff758f);
+    color:white;
+    padding-top:100px;
+}
+
+input{
+    padding:10px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+#result{
+    margin-top:20px;
+    font-size:30px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>❤️ Love Calculator ❤️</h1>
+
+<input type="text" id="name1" placeholder="Your Name"><br>
+
+<input type="text" id="name2" placeholder="Crush Name"><br>
+
+<button onclick="calculate()">Calculate ❤️</button>
+
+<div id="result"></div>
+
+<script>
+
+function calculate(){
+
+    let n1=document.getElementById("name1").value;
+    let n2=document.getElementById("name2").value;
+
+    if(n1=="" || n2==""){
+        alert("Enter both names!");
+        return;
+    }
+
+    let love=Math.floor(Math.random()*31)+70;
+
+    document.getElementById("result").innerHTML=
+    "❤️ "+love+"% Match ❤️";
+}
+
+</script>
+
+</body>
+</html>
